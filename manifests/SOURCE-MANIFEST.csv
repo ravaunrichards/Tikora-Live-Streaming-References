@@ -1,4 +1,4 @@
 source_repository,source_commit,source_path,destination_path,source_blob_sha,size_bytes,status
 Creator-Hub-Live-CHL,e077ce094387e6d27e2297e6b4501725ba2d5f6c,"","sources/Creator-Hub-Live-CHL",,,PINNED_SUBMODULE
 streambay-video-platform,a1a272eab963127b6b7264c3c1677f154ffb11f7,"","sources/streambay-video-platform",,,PINNED_SUBMODULE
-Temporary-Reference,f399e3daf1471cfe486de7c59041dee91a9ba835,"","sources/Temporary-Reference",,,PINNED_SUBMODULE
+Temporary-Reference,f399e3daf1471cfe486de7c59041dee91a9ba835,"","https://github.com/ravaunrichards/Tikora-References/tree/main/Temporary-Reference",,,CENTRAL_ARCHIVE_REFERENCE
