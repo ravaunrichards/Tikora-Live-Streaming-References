@@ -1,0 +1,11 @@
+[submodule "Creator-Hub-Live-CHL"]
+	path = sources/Creator-Hub-Live-CHL
+	url = https://github.com/ravaunrichards/Creator-Hub-Live-CHL.git
+
+[submodule "streambay-video-platform"]
+	path = sources/streambay-video-platform
+	url = https://github.com/ravaunrichards/streambay-video-platform.git
+
+[submodule "Temporary-Reference"]
+	path = sources/Temporary-Reference
+	url = https://github.com/ravaunrichards/Temporary-Reference.git
